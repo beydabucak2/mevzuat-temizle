@@ -1,80 +1,14 @@
 {
-  "bulten_tarihi": "29.11.2026",
-  "uretim_zamani": "2026-11-29T06:39:55+03:00",
+  "bulten_tarihi": "30.11.2026",
+  "uretim_zamani": "2026-11-30T07:06:48+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 12,
+  "kayit_sayisi": 1,
   "kayitlar": [
     {
-      "kategori": "kanun",
-      "baslik": "7598 Türk Kızılay Kanunu",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-1.htm",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Adana, Afyonkarahisar, Artvin, Bingöl, Denizli, Eskişehir, Hatay, İstanbul, Karaman, Mersin ve Sinop İllerinde Bulunan Bazı Alanların Orman Sınırları Dışına Çıkartılması Hakkında Karar (Karar Sayısı:",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-2.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "kanun",
-      "baslik": "6802 Sayılı Gider Vergileri Kanununun 34 üncü Maddesinin Beşinci Fıkrasında Belirtilen Vergi Oranının Yeniden Belirlenmesi Hakkındaki 30/4/2026 Tarihli ve 11263 Sayılı Cumhurbaşkanı Kararının Eki Kara",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "154 kV (Beylikköprü-DDY Beylikköprü) Brş.N. Gürsöğüt HES Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaştırılm",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-8.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "154 kV (Çifteler TM-Kırka TM) Brş.N.-Adatoprakpınar DGES TM Girdi-Çıktı Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acel",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-10.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "154 kV Yeni Mağazacılık Afyon GES (Piribeyli GES) TM-Yunak TM Enerji İletim Hattı Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi Genel Müdürlüğü Tarafından Acele Kamulaşt",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-11.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "154 kV Demirli RES TM-(Kızılırmak TM-Kırşehir 2 TM) Girdi-Çıktı (A) Enerji İletim Hattı ve 154 kV Demirli RES TM-(Kızılırmak TM-Kırşehir 2 TM) Girdi-Çıktı (B) Enerji İletim Hattı Projeleri Kapsamında",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-12.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Kamulaştırma Bilgileri Yer Alan Taşınmazın, İzmir İli, Ödemiş İlçesi, Suçıktı Mahallesinde Meydana Gelen Afet Nedeniyle Hak Sahibi Olan Afetzedelerin Barınma İhtiyacının Karşılanması Amacıyla Afet ve",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-14.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Yargıtay 9. Hukuk Dairesine Ait Kararlar",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-22.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.’nin Faaliyet İzninin İptal Edilmesine İlişkin Karar",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-19.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Bazı Kamu İktisadi Teşebbüslerine Ait Kadro ve Pozisyonların İptali ve İhdası Hakkında Karar (Karar: 2026/414)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-18.pdf",
-      "tarih": "28.11.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Bazı Kamu Kurum ve Kuruluşlarına Ait Dolu ve Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/413)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-17.pdf",
-      "tarih": "28.11.2026"
+      "kategori": "diger",
+      "baslik": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129-1.htm",
+      "tarih": "29.11.2026"
     }
   ]
 }
