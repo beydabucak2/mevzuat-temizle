@@ -1,14 +1,116 @@
 {
-  "bulten_tarihi": "30.11.2026",
-  "uretim_zamani": "2026-11-30T07:06:48+03:00",
+  "bulten_tarihi": "01.12.2026",
+  "uretim_zamani": "2026-12-01T14:41:27+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 1,
+  "kayit_sayisi": 18,
   "kayitlar": [
     {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E:&#8200;2026/163, K:&#8200;2026/234 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-9.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 29/9/2026 Tarihli ve E:&#8200;2026/62, K:&#8200;2026/211 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E:&#8200;2026/80, K:&#8200;2026/202 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-7.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E:&#8200;2026/9, K:&#8200;2026/197 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-6.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E:&#8200;2026/47, K:&#8200;2026/195 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-5.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E:&#8200;2026/29, K:&#8200;2026/194 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E:&#8200;2025/254, K:&#8200;2026/178 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-3.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Kamu Kurum ve Kuruluşları Tarafından Yapılan Genel Amaçlı Malî Raporlamanın Kavramsal Çerçevesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf",
+      "tarih": "01.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "TÜRK KIZILAY KANUNU",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7598&MevzuatTur=1&MevzuatTertip=5",
+      "tarih": "28.11.2026"
+    },
+    {
       "kategori": "diger",
-      "baslik": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129-1.htm",
-      "tarih": "29.11.2026"
+      "baslik": "2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-4.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "diger",
+      "baslik": "2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-2.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "diger",
+      "baslik": "2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-3.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "diger",
+      "baslik": "2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-5.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E:&#8200;2026/151, K:&#8200;2026/137 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-6.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E:&#8200;2026/48, K:&#8200;2026/149 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E:&#8200;2026/52, K:&#8200;2026/163 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-12.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E:&#8200;2025/258, K:&#8200;2026/161 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-11.pdf",
+      "tarih": "30.11.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 16/7/2026 Tarihli ve E:&#8200;2025/149, K:&#8200;2026/159 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf",
+      "tarih": "30.11.2026"
     }
   ]
 }
