@@ -1,50 +1,152 @@
 {
-  "bulten_tarihi": "02.12.2026",
-  "uretim_zamani": "2026-12-02T21:07:58+03:00",
+  "bulten_tarihi": "04.12.2026",
+  "uretim_zamani": "2026-12-04T01:03:31+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 7,
+  "kayit_sayisi": 24,
   "kayitlar": [
     {
-      "kategori": "karar",
-      "baslik": "Anayasa Mahkemesinin 12/5/2026 Tarihli ve 2021/55302 Başvuru Numaralı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-8.pdf",
-      "tarih": "02.12.2026"
+      "kategori": "teblig",
+      "baslik": "TAHSİLAT GENEL TEBLİĞİ (SERİ:B SIRA NO:21)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47397&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "cb_genelge",
+      "baslik": "II. Engelli Hakları Ulusal Eylem Planı (2026-2030) ile İlgili 2026/14 Sayılı Cumhurbaşkanlığı Genelgesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-2.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "Atıkların Karayolunda Taşınmasına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-3.htm",
+      "tarih": "03.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E:&#8200;2026/119, K:&#8200;2026/233 Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-7.pdf",
-      "tarih": "02.12.2026"
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/23 (Siyasi Parti Mali Denetimi), K: 2026/64 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-5.pdf",
+      "tarih": "03.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Anayasa Mahkemesinin 21/10/2026 Tarihli ve E:&#8200;2026/157, K:&#8200;2026/230 Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-6.pdf",
-      "tarih": "02.12.2026"
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/99 (Siyasi Parti Mali Denetimi), K: 2026/65 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-6.pdf",
+      "tarih": "03.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2025/7, K: 2026/196 Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-5.pdf",
-      "tarih": "02.12.2026"
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/48 (Siyasi Parti Mali Denetimi), K: 2026/66 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-7.pdf",
+      "tarih": "03.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/64, K: 2026/180 Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf",
-      "tarih": "02.12.2026"
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/59 (Siyasi Parti Mali Denetimi), K: 2026/67 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-8.pdf",
+      "tarih": "03.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/15, K: 2026/144 Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf",
-      "tarih": "02.12.2026"
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/64 (Siyasi Parti Mali Denetimi), K: 2026/68 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-9.pdf",
+      "tarih": "03.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2025/164, K: 2026/105 Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-2.pdf",
-      "tarih": "02.12.2026"
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/71 (Siyasi Parti Mali Denetimi), K: 2026/69 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-10.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/74 (Siyasi Parti Mali Denetimi), K: 2026/70 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-11.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/89 (Siyasi Parti Mali Denetimi), K: 2026/71 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-12.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2023/91 (Siyasi Parti Mali Denetimi), K: 2026/72 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-13.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 13/5/2026 Tarihli ve E: 2024/68 (Siyasi Parti Mali Denetimi), K: 2026/73 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-14.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2021/19 (Siyasi Parti Mali Denetimi), K: 2026/74 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-15.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/35 (Siyasi Parti Mali Denetimi), K: 2026/75 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-16.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/3 (Siyasi Parti Mali Denetimi), K: 2026/76 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-17.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/14 (Siyasi Parti Mali Denetimi), K: 2026/77 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-18.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2022/15 (Siyasi Parti Mali Denetimi), K: 2026/78 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-19.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Yargıtay 9. Hukuk Dairesine Ait Karar",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-32.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 22/7/2026 Tarihli ve 2023/28304 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-31.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 21/7/2026 Tarihli ve 2022/72639 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-30.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 1/7/2026 Tarihli ve 2022/50277 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-29.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 30/6/2026 Tarihli ve 2021/61184 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-28.pdf",
+      "tarih": "03.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/23 (Siyasi Parti Mali Denetimi), K: 2026/82 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-23.pdf",
+      "tarih": "03.12.2026"
     }
   ]
 }
