@@ -1,7 +1,74 @@
 {
-  "bulten_tarihi": "05.12.2026",
-  "uretim_zamani": "2026-12-05T07:13:14+03:00",
+  "bulten_tarihi": "06.12.2026",
+  "uretim_zamani": "2026-12-06T06:50:49+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 0,
-  "kayitlar": []
+  "kayit_sayisi": 11,
+  "kayitlar": [
+    {
+      "kategori": "karar",
+      "baslik": "İşkolu Tespit Kararları (No: 2026/70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-11.pdf",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-10.htm",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Emniyet Hizmetleri Sınıfı Mensupları Kıyafet Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-9.htm",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-8.htm",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "cb_karar",
+      "baslik": "Cumhurbaşkanlığı Raportörlüğü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-7.pdf",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "Türkiye Bilimler Akademisi Tarafından Tertiplenecek Uluslararası Organizasyonlar ve Toplantılardan Cumhurbaşkanı Tarafından Belirlenenlerin Yürütülmesine Yönelik 4734 Sayılı Kamu İhale Kanununun 3 ünc",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-6.pdf",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalima",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-5.pdf",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Aksaray-Ulukışla-Yenice Kesimi 2. Kısım (Km: 20+400.00-55+001.00) Yüksek Standartlı Demiryolu Hattı Projesinin Belirlenen İş Programına ve Taahhüt Edilen Sürelere Uygun Şekilde Tamamlanması Amacıyla B",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-4.pdf",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Halkalı-Ispartakule-Çerkezköy Yüksek Standartlı Demiryolu Projesinin Km:41+120-60+435 Arasındaki Kesiminde Gerçekleştirilen Güzergâh Revizyonu Nedeniyle Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-3.pdf",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12088)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-2.pdf",
+      "tarih": "05.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "İçişleri Bakanlığı (Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı) Tarafından, 30/5/1985 Tarihli ve 3212 Sayılı Kanun Kapsamında 2027 Yılında Anlaşma Akdedilmeksizin Verilebilecek Mal veya",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-1.pdf",
+      "tarih": "05.12.2026"
+    }
+  ]
 }
