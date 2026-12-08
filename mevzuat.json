@@ -1,14 +1,7 @@
 {
-  "bulten_tarihi": "07.12.2026",
-  "uretim_zamani": "2026-12-07T07:09:51+03:00",
+  "bulten_tarihi": "08.12.2026",
+  "uretim_zamani": "2026-12-08T11:07:28+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 1,
-  "kayitlar": [
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığı Çalışma Usul ve Esasları Hakkında Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-1.htm",
-      "tarih": "06.12.2026"
-    }
-  ]
+  "kayit_sayisi": 0,
+  "kayitlar": []
 }
