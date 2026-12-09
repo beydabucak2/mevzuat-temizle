@@ -1,7 +1,14 @@
 {
-  "bulten_tarihi": "08.12.2026",
-  "uretim_zamani": "2026-12-08T11:07:28+03:00",
+  "bulten_tarihi": "09.12.2026",
+  "uretim_zamani": "2026-12-09T10:37:11+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 0,
-  "kayitlar": []
+  "kayit_sayisi": 1,
+  "kayitlar": [
+    {
+      "kategori": "sozlesme",
+      "baslik": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf",
+      "tarih": "09.12.2026"
+    }
+  ]
 }
