@@ -1,44 +1,20 @@
 {
-  "bulten_tarihi": "12.12.2026",
-  "uretim_zamani": "2026-12-12T15:16:27+03:00",
+  "bulten_tarihi": "13.12.2026",
+  "uretim_zamani": "2026-12-13T12:57:52+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 6,
+  "kayit_sayisi": 2,
   "kayitlar": [
     {
-      "kategori": "karar",
-      "baslik": "Danıştay Yedinci Dairesine Ait Karar",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf",
-      "tarih": "12.12.2026"
-    },
-    {
-      "kategori": "genelge",
-      "baslik": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf",
-      "tarih": "12.12.2026"
-    },
-    {
       "kategori": "teblig",
-      "baslik": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf",
-      "tarih": "12.12.2026"
+      "baslik": "Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/14)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm",
+      "tarih": "13.12.2026"
     },
     {
-      "kategori": "cb_genelge",
-      "baslik": "Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf",
-      "tarih": "12.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
-      "tarih": "12.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "İTHALATTA KORUNMA ÖNLEMLERİNE İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2026/7)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47406&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "11.12.2026"
+      "kategori": "kanun",
+      "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf",
+      "tarih": "13.12.2026"
     }
   ]
 }
