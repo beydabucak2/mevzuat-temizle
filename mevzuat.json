@@ -1,20 +1,38 @@
 {
-  "bulten_tarihi": "13.12.2026",
-  "uretim_zamani": "2026-12-13T12:57:52+03:00",
+  "bulten_tarihi": "14.12.2026",
+  "uretim_zamani": "2026-12-14T13:38:23+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 2,
+  "kayit_sayisi": 5,
   "kayitlar": [
     {
-      "kategori": "teblig",
-      "baslik": "Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/14)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm",
-      "tarih": "13.12.2026"
+      "kategori": "diger",
+      "baslik": "2026 Yılı Kasım Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-5.pdf",
+      "tarih": "14.12.2026"
     },
     {
-      "kategori": "kanun",
-      "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf",
-      "tarih": "13.12.2026"
+      "kategori": "diger",
+      "baslik": "2026 Yılı Kasım Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-4.pdf",
+      "tarih": "14.12.2026"
+    },
+    {
+      "kategori": "diger",
+      "baslik": "2026 Yılı Kasım Ayına Ait Hariçte İşleme İzin Belgelerinin (H1) Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-6.pdf",
+      "tarih": "14.12.2026"
+    },
+    {
+      "kategori": "diger",
+      "baslik": "2026 Yılı Kasım Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-7.pdf",
+      "tarih": "14.12.2026"
+    },
+    {
+      "kategori": "diger",
+      "baslik": "2026 Yılı Kasım Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-8.pdf",
+      "tarih": "14.12.2026"
     }
   ]
 }
