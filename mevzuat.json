@@ -1,62 +1,80 @@
 {
-  "bulten_tarihi": "15.12.2026",
-  "uretim_zamani": "2026-12-15T19:40:57+03:00",
+  "bulten_tarihi": "16.12.2026",
+  "uretim_zamani": "2026-12-16T13:09:52+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 9,
+  "kayit_sayisi": 12,
   "kayitlar": [
     {
-      "kategori": "yonetmelik",
-      "baslik": "Adlî ve Önleme Aramaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-1.htm",
-      "tarih": "15.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasında Tarife Uygulama Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-2.htm",
-      "tarih": "15.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Mali Bünyelerine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-3.htm",
-      "tarih": "15.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Sermaye Yeterliliklerinin Ölçülmesine ve Değerlendirilmesine İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-4.htm",
-      "tarih": "15.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Teknik Karşılıklarına ve Bu Karşılıkların Yatırılacağı Varlıklara İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-5.htm",
-      "tarih": "15.12.2026"
+      "kategori": "teblig",
+      "baslik": "Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm",
+      "tarih": "16.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "Milli Emlak Genel Tebliği (Sıra No: 334)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 427)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-6.htm",
-      "tarih": "15.12.2026"
+      "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-9.htm",
+      "tarih": "16.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "Zorunlu Karşılıklar Hakkında Tebliğ (Sayı: 2013/15)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/13)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm",
+      "tarih": "16.12.2026"
     },
     {
       "kategori": "kanun",
-      "baslik": "5957 Sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin Düzenlenmesi Hakkında Kanunun 10 uncu Maddesinde Yer Alan Parasal Sınırların Artırılmasına İlişkin T",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-7.htm",
-      "tarih": "15.12.2026"
+      "baslik": "6585 Sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanunun 18 inci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm",
+      "tarih": "16.12.2026"
     },
     {
-      "kategori": "diger",
-      "baslik": "Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-9.htm",
-      "tarih": "15.12.2026"
+      "kategori": "kanun",
+      "baslik": "6563 Sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanunun 12 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm",
+      "tarih": "16.12.2026"
     },
     {
-      "kategori": "teblig",
-      "baslik": "Gümrük Genel Tebliği (Gümrük İşlemleri) (Seri No: 102)’nde Değişiklik Yapılmasına Dair Tebliğ (Gümrük İşlemleri) (Seri No: 220)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-8.htm",
-      "tarih": "15.12.2026"
+      "kategori": "kanun",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm",
+      "tarih": "16.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
+      "tarih": "16.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-4.htm",
+      "tarih": "16.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm",
+      "tarih": "16.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Da",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
+      "tarih": "16.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-11.htm",
+      "tarih": "16.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf",
+      "tarih": "16.12.2026"
     }
   ]
 }
