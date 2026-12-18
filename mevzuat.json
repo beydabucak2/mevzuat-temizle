@@ -1,80 +1,92 @@
 {
-  "bulten_tarihi": "16.12.2026",
-  "uretim_zamani": "2026-12-16T13:09:52+03:00",
+  "bulten_tarihi": "18.12.2026",
+  "uretim_zamani": "2026-12-18T05:05:19+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 12,
+  "kayit_sayisi": 14,
   "kayitlar": [
     {
-      "kategori": "teblig",
-      "baslik": "Sigortacılık Tekdüzen Hesap Planı ve İzahnamesi Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-10.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "Sigorta ve Reasürans ile Emeklilik Şirketlerinin Finansal Tablolarının Sunumu Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-9.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "Zorunlu Karşılıklar Hakkında Tebliğ (Sayı: 2013/15)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/13)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "kanun",
-      "baslik": "6585 Sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanunun 18 inci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "kanun",
-      "baslik": "6563 Sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanunun 12 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "kanun",
-      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "kanun",
-      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Ormancılık Faaliyetlerinde Kullanılacak Damga veya Damga Yerine Geçecek İşaretlere Ait Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-4.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Sigorta ve Reasürans Şirketleri ile Emeklilik Şirketlerinin Finansal Raporlamaları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Da",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
-      "tarih": "16.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "4749 Sayılı Kanun Kapsamında Dış Finansman Sağlanmasına İlişkin Usul ve Esaslar Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-11.htm",
-      "tarih": "16.12.2026"
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 22/7/2026 Tarihli ve 2022/94960 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-14.pdf",
+      "tarih": "17.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf",
-      "tarih": "16.12.2026"
+      "baslik": "Anayasa Mahkemesinin 21/7/2026 Tarihli ve 2023/7204 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 1/7/2026 Tarihli ve 2020/23815 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 30/6/2026 Tarihli ve 2021/65313 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 17/6/2026 Tarihli ve 2024/59944 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 17/9/2026 Tarihli ve 2024/43621 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 2/7/2026 Tarihli ve 2024/22450 Başvuru Numaralı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/115, K: 2026/215 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/22, K: 2026/179 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2024/150, K: 2026/65 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "Doğal Çiçek Soğanlarının 2027 Yılı İhracat Listesi Hakkında Tebliğ (No: 2026/32)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-3.htm",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Türk Silahlı Kuvvetlerinde, Jandarma Genel Komutanlığında ve Sahil Güvenlik Komutanlığında İlk Nasıp İstihkakına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-2.htm",
+      "tarih": "17.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı Kararı",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-1.pdf",
+      "tarih": "17.12.2026"
     }
   ]
 }
