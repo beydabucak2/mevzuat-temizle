@@ -1,98 +1,50 @@
 {
-  "bulten_tarihi": "19.12.2026",
-  "uretim_zamani": "2026-12-19T04:59:01+03:00",
+  "bulten_tarihi": "21.12.2026",
+  "uretim_zamani": "2026-12-21T04:57:41+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 15,
+  "kayit_sayisi": 7,
   "kayitlar": [
     {
-      "kategori": "teblig",
-      "baslik": "4054 SAYILI REKABETİN KORUNMASI HAKKINDA KANUNUN 16 NCI MADDESİNİN BİRİNCİ FIKRASINDA ÖNGÖRÜLEN İDARİ PARA CEZASI ALT SINIRININ 31/12/2027 TARİHİNE KADAR GEÇERLİ OLMAK ÜZERE ARTIRILMASINA İLİŞKİN T",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47415&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "11.12.2026"
+      "kategori": "yonetmelik",
+      "baslik": "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-1.htm",
+      "tarih": "20.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "5957 SAYILI SEBZE VE MEYVELER İLE YETERLİ ARZ VE TALEP DERİNLİĞİ BULUNAN DİĞER MALLARIN TİCARETİNİN DÜZENLENMESİ HAKKINDA KANUNUN 10 UNCU MADDESİNDE YER ALAN PARASAL SINIRLARIN ARTIRILMASINA İLİŞKİN",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47416&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "15.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "DOĞAL ÇİÇEK SOĞANLARININ 2027 YILI İHRACAT LİSTESİ HAKKINDA TEBLİĞ (TEBLİĞ NO: 2026/32)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47418&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "17.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "2872 SAYILI ÇEVRE KANUNU UYARINCA ALINACAK GERİ KAZANIM KATILIM PAYI TUTARLARINA İLİŞKİN TEBLİĞ (2027/1)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47410&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "18.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "7381 SAYILI NÜKLEER DÜZENLEME KANUNUNUN 25 İNCİ MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47411&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "18.12.2026"
-    },
-    {
-      "kategori": "cb_yonetmelik",
-      "baslik": "DEFTERDARLIKLARIN KURULUŞ VE GÖREV YÖNETMELİĞİ",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47409&MevzuatTur=7&MevzuatTertip=5",
-      "tarih": "18.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm",
-      "tarih": "18.12.2026"
+      "baslik": "Sperma Üretimine Dair Tebliğ (No: 2026/4)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-6.htm",
+      "tarih": "19.12.2026"
     },
     {
       "kategori": "yonetmelik",
-      "baslik": "Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-5.htm",
-      "tarih": "18.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
-      "tarih": "18.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm",
-      "tarih": "18.12.2026"
-    },
-    {
-      "kategori": "teblig",
-      "baslik": "Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm",
-      "tarih": "18.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf",
-      "tarih": "18.12.2026"
+      "baslik": "Resmî İlan ve Reklam Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-5.htm",
+      "tarih": "19.12.2026"
     },
     {
       "kategori": "yonetmelik",
-      "baslik": "Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm",
-      "tarih": "18.12.2026"
+      "baslik": "Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm",
+      "tarih": "19.12.2026"
     },
     {
       "kategori": "yonetmelik",
-      "baslik": "Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-4.htm",
-      "tarih": "18.12.2026"
+      "baslik": "Karayolları Trafik Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-3.htm",
+      "tarih": "19.12.2026"
     },
     {
       "kategori": "yonetmelik",
-      "baslik": "Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm",
-      "tarih": "18.12.2026"
+      "baslik": "Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-2.htm",
+      "tarih": "19.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Aile ve Sosyal Hizmetler Bakanlığı Disiplin Amirleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-1.htm",
+      "tarih": "19.12.2026"
     }
   ]
 }
