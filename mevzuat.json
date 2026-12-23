@@ -1,14 +1,26 @@
 {
-  "bulten_tarihi": "22.12.2026",
-  "uretim_zamani": "2026-12-22T06:48:51+03:00",
+  "bulten_tarihi": "23.12.2026",
+  "uretim_zamani": "2026-12-23T06:15:03+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 1,
+  "kayit_sayisi": 3,
   "kayitlar": [
     {
       "kategori": "teblig",
-      "baslik": "SPERMA ÜRETİMİNE DAİR TEBLİĞ (TEBLİĞ NO: 2026/4)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47423&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "19.12.2026"
+      "baslik": "Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm",
+      "tarih": "22.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
+      "tarih": "22.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-1.htm",
+      "tarih": "22.12.2026"
     }
   ]
 }
