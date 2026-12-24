@@ -1,26 +1,92 @@
 {
-  "bulten_tarihi": "23.12.2026",
-  "uretim_zamani": "2026-12-23T06:15:03+03:00",
+  "bulten_tarihi": "24.12.2026",
+  "uretim_zamani": "2026-12-24T06:08:13+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 3,
+  "kayit_sayisi": 14,
   "kayitlar": [
     {
       "kategori": "teblig",
-      "baslik": "Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm",
-      "tarih": "22.12.2026"
+      "baslik": "2027 YILI TANIKLIK ÜCRET TARİFESİ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47428&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "LİSANSLI YEDİEMİN DEPOLARI YÖNETMELİĞİ ÜCRET TARİFESİ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47429&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "SATIŞ GİDERLERİ TARİFESİ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47430&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "2872 SAYILI ÇEVRE KANUNU UYARINCA VERİLECEK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (2027/1)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47431&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "2027 YILINA AİT GENEL YATIRIM VE FİNANSMAN PROGRAMININ UYGULANMASINA İLİŞKİN USUL VE ESASLARIN BELİRLENMESİNE DAİR TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47432&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "TÜTÜN MAMULLERİ VE ALKOLLÜ İÇKİLERİN SATIŞINA VE SUNUMUNA İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 15 İNCİ MADDESİNİN UYGULANMASI İLE İLGİLİ TEBLİĞ (TEBLİĞ NO: 2026/33)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47433&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "ALKOL VE ALKOLLÜ İÇKİ TESİSLERİNİN HAİZ OLMALARI GEREKEN TEKNİK ŞARTLAR, KURULMALARI, İŞLETİLMELERİ VE DENETLENMELERİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 21 İNCİ MADDESİNİN UYGULANMASINA D",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47434&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "ALKOL VE ALKOLLÜ İÇKİLERİN İÇ VE DIŞ TİCARETİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 14 ÜNCÜ VE GEÇİCİ 5 İNCİ MADDELERİNİN UYGULANMASINA DAİR TEBLİĞ (TEBLİĞ NO: 2026/35)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47435&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "ETİL ALKOL VE METANOLÜN ÜRETİMİ İLE İÇ VE DIŞ TİCARETİNE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİĞİN 25 İNCİ VE 26 NCI MADDELERİNİN UYGULANMASINA DAİR TEBLİĞ (TEBLİĞ NO: 2026/36)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47436&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "Yükseköğretim Kurulu Üyeliklerine, Prof. Dr. Naci GÜNDOĞAN, Prof. Dr. Burhaneddin SANDIKÇI, Prof. Dr. Erol ARCAKLIOĞLU, Prof. Dr. Arif BİLGİN’in Seçilmesine Dair Karar (Karar:&#8200;2026/435)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-13.pdf",
+      "tarih": "23.12.2026"
     },
     {
       "kategori": "yonetmelik",
-      "baslik": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
-      "tarih": "22.12.2026"
+      "baslik": "Millî Eğitim Bakanlığı Özel Eğitim Kurumları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-1.htm",
+      "tarih": "23.12.2026"
     },
     {
-      "kategori": "yonetmelik",
-      "baslik": "Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-1.htm",
-      "tarih": "22.12.2026"
+      "kategori": "teblig",
+      "baslik": "Tütün Mamulleri ve Alkollü İçkilerin Satışına ve Sunumuna İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 15 inci Maddesinin Uygulanması ile İlgili Tebliğ (No: 2026/33)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-7.htm",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "Etil Alkol ve Metanolün Üretimi ile İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 25 inci ve 26 ncı Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/36)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-10.htm",
+      "tarih": "23.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "Alkol ve Alkollü İçkilerin İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 14 üncü ve Geçici 5 inci Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/35)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-9.htm",
+      "tarih": "23.12.2026"
     }
   ]
 }
