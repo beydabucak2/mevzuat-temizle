@@ -1,128 +1,116 @@
 {
-  "bulten_tarihi": "25.12.2026",
-  "uretim_zamani": "2026-12-25T05:58:54+03:00",
+  "bulten_tarihi": "26.12.2026",
+  "uretim_zamani": "2026-12-26T05:53:26+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 20,
+  "kayit_sayisi": 18,
   "kayitlar": [
     {
       "kategori": "teblig",
-      "baslik": "SU, ELEKTRİK VE GAZ SAYAÇLARI TAMİR VE AYAR ÜCRET TARİFESİ HAKKINDA TEBLİĞ (TEBLİĞ NO: MSÜGGM – 2026/1)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47437&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "cb_karar",
-      "baslik": "Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar:&#8200;2026/436)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-10.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "23/11/2021 Tarihli ve 4858 Sayılı Cumhurbaşkanı Kararıyla Onaylanan Ekonomik İşbirliği Teşkilatı (EİT) Kültür Enstitüsü Şartının Türkiye Cumhuriyeti Bakımından Sona Erdirilmesi Hakkında Karar (Karar S",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-12.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Ankara İli, Kızılcahamam İlçesinde Bulunan Bazı Alanların Türkiye Sağlık Vadisi Endüstri Bölgesi Olarak İlan Edilmesi Hakkında Karar (Karar Sayısı: 12141)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-13.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "kanun",
-      "baslik": "8/1/2002 Tarihli ve 4736 Sayılı Kanunun 1 inci Maddesinin Birinci Fıkrası Hükmünden Muaf Tutulacakların Tespitine Dair 28/1/2002 Tarihli ve 2002/3654 Sayılı Bakanlar Kurulu Kararında Değişiklik Yapılm",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-14.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "khk",
-      "baslik": "633 Sayılı Sosyal Hizmetler Alanında Bazı Düzenlemeler Hakkında Kanun Hükmünde Kararnamenin Ek 4 üncü Maddesinin Birinci Fıkrasının (b) Bendinde Yer Alan Doğum Yardımı Tutarının Yeniden Belirlenmesi H",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-15.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-16.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "kanun",
-      "baslik": "5510 Sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 108 inci Maddesinin Uygulanma Süresinin 31/12/2027 Tarihine Kadar Uzatılması Hakkında Karar (Karar Sayısı: 12145)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-17.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "17/4/2006 Tarihli ve 2006/10344 Sayılı Bakanlar Kurulu Kararı ile Yürürlüğe Konulan Devlet Memurlarına Ödenecek Zam ve Tazminatlara İlişkin Karar ve Eki Cetvellerin 2027 Yılında da Uygulanmaya Devam E",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-18.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Yataklı Tedavi Kurumları İşletme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik (Karar Sayısı: 12147)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-19.pdf",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Özellik Arz Eden Binaların Tasarım Gözetimi ve Kontrolü Hizmetlerine Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-1.htm",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-2.htm",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-4.htm",
-      "tarih": "24.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Danıştay Onüçüncü Dairesine Ait Karar",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-9.pdf",
-      "tarih": "24.12.2026"
+      "baslik": "YURT DIŞI TEBLİGAT VE İSTİNABE TALEPLERİNDE UYULMASI GEREKEN USUL VE ESASLARA DAİR TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47438&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "25.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "Su, Elektrik ve Gaz Sayaçları Tamir ve Ayar Ücret Tarifesi Hakkında Tebliğ (No: MSÜGGM – 2026/1)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-8.htm",
-      "tarih": "24.12.2026"
+      "baslik": "6502 SAYILI TÜKETİCİNİN KORUNMASI HAKKINDA KANUNUN 68 İNCİ VE TÜKETİCİ HAKEM HEYETLERİ YÖNETMELİĞİNİN 6 NCI MADDELERİNDE YER ALAN PARASAL SINIRLARIN ARTIRILMASINA İLİŞKİN TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47440&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "25.12.2026"
     },
     {
-      "kategori": "yonetmelik",
-      "baslik": "Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-6.htm",
-      "tarih": "24.12.2026"
+      "kategori": "teblig",
+      "baslik": "6502 SAYILI TÜKETİCİNİN KORUNMASI HAKKINDA KANUNUN 77 NCİ MADDESİNE GÖRE 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47441&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "25.12.2026"
     },
     {
-      "kategori": "yonetmelik",
-      "baslik": "Ölçü ve Ölçü Aletlerinden Alınacak Muayene ve Damgalama Ücret Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-5.htm",
-      "tarih": "24.12.2026"
+      "kategori": "teblig",
+      "baslik": "İŞ YERİ DIŞINDA KURULAN SÖZLEŞMELER YÖNETMELİĞİNİN 2 NCİ MADDESİNDE YER ALAN PARASAL SINIRIN ARTIRILMASINA İLİŞKİN TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47442&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "25.12.2026"
     },
     {
-      "kategori": "yonetmelik",
-      "baslik": "İçişleri Bakanlığının Trafik Görevlerinin Yürütülmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-3.htm",
-      "tarih": "24.12.2026"
+      "kategori": "teblig",
+      "baslik": "4646 SAYILI DOĞAL GAZ PİYASASI KANUNUNUN (ELEKTRİK PİYASASI KANUNUNDA DEĞİŞİKLİK YAPILMASI VE DOĞAL GAZ PİYASASI HAKKINDA KANUN) 9 UNCU MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47443&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "25.12.2026"
     },
     {
-      "kategori": "yonetmelik",
-      "baslik": "Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Bütçe ve Muhasebe Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-7.htm",
-      "tarih": "24.12.2026"
+      "kategori": "teblig",
+      "baslik": "5015 SAYILI PETROL PİYASASI KANUNUNUN 19 UNCU MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI HAKKINDA TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47444&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "5307 SAYILI SIVILAŞTIRILMIŞ PETROL GAZLARI (LPG) PİYASASI KANUNU VE ELEKTRİK PİYASASI KANUNUNDA DEĞİŞİKLİK YAPILMASINA DAİR KANUNUN 16 NCI MADDESİ UYARINCA 2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47445&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "genelge",
+      "baslik": "Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "6446 Sayılı Elektrik Piyasası Kanununun 16 ncı Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Hakkında Tebliğ",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-14.htm",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "4646 Sayılı Doğal Gaz Piyasası Kanununun (Elektrik Piyasası Kanununda Değişiklik Yapılması ve Doğal Gaz Piyasası Hakkında Kanun) 9 uncu Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezaları Ha",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-11.htm",
+      "tarih": "25.12.2026"
     },
     {
       "kategori": "karar",
-      "baslik": "Türkiye Cumhuriyeti ile Kuzey Makedonya Cumhuriyeti Arasındaki Serbest Ticaret Anlaşması Tarafından Kurulan Ortak Komitenin Mezkûr Anlaşmanın “Menşeli Ürünler” Kavramının Tanımı ve İdari İşbirliği Yön",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-11.pdf",
-      "tarih": "24.12.2026"
+      "baslik": "İstanbul İli, Fatih İlçesi Sınırları İçerisinde Bulunan ve Ekli Kroki ile Listelerde Sınır, Koordinat ile Ada Numaraları Gösterilen Taşınmazların, Bazı Alanların Yenileme Alanı Olarak Belirlenmesi Hak",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-20.pdf",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "4458 Sayılı Gümrük Kanununa Göre Tasfiye Edilecek Bazı Eşyaya Uygulanacak Ek Mali Yükümlülük Esaslarının Düzenlenmesi Hakkında Karar (Karar Sayısı: 12153)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-16.pdf",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "karar",
+      "baslik": "İzmir İlinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı: 12156)",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-19.pdf",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "İşkolları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-1.htm",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Binalarda Enerji Performansı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-2.htm",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "cb_genelge",
+      "baslik": "Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-5.pdf",
+      "tarih": "25.12.2026"
+    },
+    {
+      "kategori": "yonetmelik",
+      "baslik": "Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-4.htm",
+      "tarih": "25.12.2026"
     }
   ]
 }
