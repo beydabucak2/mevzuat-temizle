@@ -1,7 +1,14 @@
 {
-  "bulten_tarihi": "28.12.2026",
-  "uretim_zamani": "2026-12-28T05:45:42+03:00",
+  "bulten_tarihi": "29.12.2026",
+  "uretim_zamani": "2026-12-29T07:36:49+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 0,
-  "kayitlar": []
+  "kayit_sayisi": 1,
+  "kayitlar": [
+    {
+      "kategori": "cb_genelge",
+      "baslik": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) ile İlgili 2026/17 Sayılı Cumhurbaşkanlığı Genelgesi",
+      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-6.pdf",
+      "tarih": "28.12.2026"
+    }
+  ]
 }
