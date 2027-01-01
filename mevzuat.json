@@ -1,110 +1,182 @@
 {
-  "bulten_tarihi": "31.12.2026",
-  "uretim_zamani": "2026-12-31T06:36:26+03:00",
+  "bulten_tarihi": "01.01.2027",
+  "uretim_zamani": "2027-01-01T06:43:28+03:00",
   "taranan_satir_sayisi": 30,
-  "kayit_sayisi": 17,
+  "kayit_sayisi": 29,
   "kayitlar": [
     {
       "kategori": "teblig",
-      "baslik": "2027 YILI HELAL AKREDİTASYON KURUMU İDARİ PARA CEZALARININ YENİDEN DEĞERLEMESİNE İLİŞKİN TEBLİĞ",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47466&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "baslik": "YURT İÇİNDE DÜZENLENEN ULUSLARARASI FUARLARA İLİŞKİN TEBLİĞ (İTHALAT: 2027/1)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47474&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "7552 SAYILI İKLİM KANUNU UYARINCA UYGULANACAK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (2027/1)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47467&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "baslik": "UKRAYNA MENŞELİ BAZI TARIM ÜRÜNLERİNİN İTHALATINDA TARİFE KONTENJANI UYGULANMASINA İLİŞKİN TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47497&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "SİVİL HAVACILIK GENEL MÜDÜRLÜĞÜ TARAFINDAN VERİLECEK İDARİ PARA CEZALARI HAKKINDA YÖNETMELİKTE YER ALAN İDARİ PARA CEZALARININ YENİDEN DEĞERLENDİRİLMESİNE İLİŞKİN TEBLİĞ (2027/2)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47468&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "baslik": "UKRAYNA MENŞELİ BAZI SANAYİ ÜRÜNLERİNİN İTHALATINDA TARİFE KONTENJANI UYGULANMASINA İLİŞKİN TEBLİĞ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47496&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "YETKİ BELGESİ VE SERTİFİKA BEDELLERİ HAKKINDA TEBLİĞ (SIRA NUMARASI: 2027/1)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47469&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "baslik": "İTHALATTA KOTA VE TARİFE KONTENJANI İDARESİNE İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2027/3)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47495&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "5627 SAYILI ENERJİ VERİMLİLİĞİ KANUNUNUN 10 UNCU MADDESİNE GÖRE 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (SIRA NUMARASI: 2027/2)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47470&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "baslik": "İTHALATTA KOTA VE TARİFE KONTENJANI İDARESİNE İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2027/2)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47494&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "2920 SAYILI TÜRK SİVİL HAVACILIK KANUNU UYARINCA VERİLECEK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (2027/1)",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47471&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "baslik": "İTHALATTA KOTA VE TARİFE KONTENJANI İDARESİNE İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2027/1)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47493&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "2027 YILI SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK ASGARİ ÜCRET TARİFESİ",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47472&MevzuatTur=9&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "baslik": "İTHALAT İŞLEMLERİNDE ELEKTRONİK BAŞVURU İÇİN YETKİLENDİRME TEBLİĞİ (İTHALAT: 2027/19)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47492&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
-      "kategori": "cb_yonetmelik",
-      "baslik": "TAŞINMAZ DEĞERLEME RAPORU VERİLERİNİN TAPU VE KADASTRO GENEL MÜDÜRLÜĞÜNE ELEKTRONİK ORTAMDA GÖNDERİLMESİNE İLİŞKİN YÖNETMELİK",
-      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47465&MevzuatTur=7&MevzuatTertip=5",
-      "tarih": "30.12.2026"
+      "kategori": "teblig",
+      "baslik": "ASKIYA ALMA SİSTEMİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/18)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47491&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
     },
     {
-      "kategori": "karar",
-      "baslik": "Ticari İthalat Maksadı Dışında Yurt Dışından Getirilecek Televizyon, Radyo, Video ve Birleşik Cihazlar ile Görsel ve/veya İşitsel Yayınları Alabilen Diğer Cihazlardan 2027 Yılında Alınacak Maktu Ücret",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-16.pdf",
-      "tarih": "30.12.2026"
+      "kategori": "teblig",
+      "baslik": "ÇİFT KULLANIMLI MALZEME VE TEKNOLOJİLERE DAİR BELGELERİN ONAYLANMASINA İLİŞKİN TEBLİĞ (İTHALAT: 2027/12)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47490&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "KİMYASAL SİLAHLAR SÖZLEŞMESİ EKİNDE YER ALAN KİMYASAL MADDELERİN İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/17)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47489&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "BAZI PATLAYICI MADDELER, ATEŞLİ SİLAHLAR, BIÇAKLAR VE BENZERİ ALETLERİN İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/11)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47488&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "BANKNOT VE BENZERİ KIYMETLİ EVRAKA MAHSUS KÂĞITLARIN İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/10)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47487&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "KULLANILMIŞ VEYA YENİLEŞTİRİLMİŞ EŞYA İTHALATINA İLİŞKİN TEBLİĞ (İTHALAT: 2027/9)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47485&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "KAMU KURUM VE KURULUŞLARI TARAFINDAN YAPILACAK İTHALATTA ALINACAK İZİN HAKKINDA TEBLİĞ (İTHALAT: 2027/15)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47484&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "SİVİL HAVA TAŞITLARININ İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/8)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47483&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "ELEKTRONİK KİMLİK BİLGİSİNİ HAİZ EŞYANIN İTHALATI HAKKINDA TEBLİĞ (İTHALAT: 2027/7)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47482&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "GENELLEŞTİRİLMİŞ TERCİHLER SİSTEMİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/6)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47481&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "MUSHAFLARIN İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/14)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47480&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "HARİTALAR VE HARİTA BİLGİSİ İÇEREN EŞYANIN İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/5)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47479&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "YÜKSEK YOĞUNLUKLU TATLANDIRICILARIN İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/4)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47478&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "İŞ SAĞLIĞI VE GÜVENLİĞİNİ ETKİLEYEN BAZI MADDELERİN İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/13)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47476&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "HARP SİLAHLARI İLE BUNLARIN AKSAM VE PARÇALARININ İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/2)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47475&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "GÜBRE İTHALİNE İLİŞKİN TEBLİĞ (İTHALAT: 2027/16)",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47486&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "31/12/2026 tarihli ve 33477 4. mükerrer sayılı Resmî Gazete’de, Tebliğler yayımlanmıştır.",
+      "link": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=4",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "kanun",
-      "baslik": "30/5/1985 Tarihli ve 3212 Sayılı Kanun Kapsamında 2027 Yılında Anlaşma Akdedilmeksizin Verilebilecek Mal veya Hizmetlerin Parasal Limiti ile Cinsinin Belirlenmesine İlişkin Karar (Karar Sayısı: 12172)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-17.pdf",
-      "tarih": "30.12.2026"
-    },
-    {
-      "kategori": "karar",
-      "baslik": "Kamu Kurum ve Kuruluşlarının Ürettikleri Bazı Mal ve Hizmetlerden Ücretsiz veya İndirimli Olarak Faydalanacakların Tespitine İlişkin Karar (Karar Sayısı: 12173)",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-18.pdf",
-      "tarih": "30.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Hasta Hakları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm",
-      "tarih": "30.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-3.htm",
-      "tarih": "30.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-4.htm",
-      "tarih": "30.12.2026"
-    },
-    {
-      "kategori": "yonetmelik",
-      "baslik": "Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-5.htm",
-      "tarih": "30.12.2026"
+      "baslik": "31/12/2026 tarihli ve 33477 2. mükerrer sayılı Resmî Gazete’de, 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu yayımlanmıştır.",
+      "link": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=2",
+      "tarih": "31.12.2026"
     },
     {
       "kategori": "teblig",
-      "baslik": "Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm",
-      "tarih": "30.12.2026"
+      "baslik": "31/12/2026 tarihli ve 33477 3. mükerrer sayılı Resmî Gazete’de, Cumhurbaşkanı Kararları ile Tebliğler yayımlanmıştır.",
+      "link": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=3",
+      "tarih": "31.12.2026"
     },
     {
-      "kategori": "karar",
-      "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurulunun 28/12/2026 Tarihli ve 75935942-050.01.04-[01/48700] Sayılı Kararı",
-      "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-15.pdf",
-      "tarih": "30.12.2026"
+      "kategori": "yonetmelik",
+      "baslik": "31/12/2026 tarihli ve 33477 5. mükerrer sayılı Resmî Gazete’de, Kanun, Cumhurbaşkanı Kararları, Yönetmelikler, Tebliğler ve Kurul Kararları yayımlanmıştır.",
+      "link": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "teblig",
+      "baslik": "HUKUK MUHAKEMELERİ KANUNU HAKEM ÜCRET TARİFESİ",
+      "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47473&MevzuatTur=9&MevzuatTertip=5",
+      "tarih": "31.12.2026"
+    },
+    {
+      "kategori": "kanun",
+      "baslik": "31/12/2026 tarihli ve 33477 mükerrer sayılı Resmî Gazete’de, 2027 Yılı Merkezi Yönetim Bütçe Kanunu yayımlanmıştır.",
+      "link": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=1",
+      "tarih": "31.12.2026"
     }
   ]
 }
